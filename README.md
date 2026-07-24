@@ -1,16 +1,155 @@
-# React + Vite
+# 🌦️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive weather application built using **React.js** that provides real-time weather information for any city worldwide. The application fetches live weather data using a weather API and displays current temperature, humidity, wind speed, weather conditions, and more in an intuitive user interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🔍 Search weather by city name
+- 🌡️ Real-time temperature display
+- ☁️ Weather condition with icons
+- 💧 Humidity information
+- 🌬️ Wind speed details
+- 📍 Location-based weather search (optional)
+- 📱 Fully responsive design
+- ⚡ Fast and user-friendly interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React.js
+- **Styling:** CSS / Tailwind CSS
+- **API:** OpenWeatherMap API
+- **HTTP Client:** Fetch API / Axios
+
+---
+
+## 📂 Project Structure
+
+```
+Weather-App/
+│── public/
+│── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│── package.json
+│── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/weather-app.git
+```
+
+2. Navigate to the project
+
+```bash
+cd weather-app
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Create a `.env` file in the project root
+
+```env
+VITE_WEATHER_API_KEY=your_api_key_here
+```
+
+5. Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔑 API Configuration
+
+This project uses the **OpenWeatherMap API**.
+
+1. Create an account on OpenWeatherMap.
+2. Generate your API key.
+3. Add the API key to your `.env` file.
+
+Example:
+
+```env
+VITE_WEATHER_API_KEY=xxxxxxxxxxxxxxxxxxxxxxxx
+```
+
+---
+
+## 📸 Screenshots
+
+_Add screenshots of the application here._
+
+---
+
+## 🌟 Future Enhancements
+
+- 5-Day Weather Forecast
+- Air Quality Index (AQI)
+- Weather Maps
+- Sunrise & Sunset Information
+- Recent Search History
+- Dark Mode
+- Geolocation Support
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push the branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Shreyas A S**
+
+- GitHub: https://github.com/shreyasaele2032
+
+---
+
+⭐ If you found this project useful, don't forget to star the repository!
